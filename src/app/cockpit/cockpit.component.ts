@@ -10,7 +10,9 @@ export class CockpitComponent {
     serverName: string;
     serverContent: string;
   }>();
-  @Output('bpCreated') bluePrintCreated = new EventEmitter<{
+  //  This alias doesn't seem to work?
+  //@Output('bpCreated') bluePrintCreated = new EventEmitter<{
+  @Output() bluePrintCreated = new EventEmitter<{
     serverName: string;
     serverContent: string;
   }>();
